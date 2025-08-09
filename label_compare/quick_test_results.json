@@ -1,0 +1,315 @@
+[
+  {
+    "model": "tft_simple",
+    "labeler": "weak_supervision",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.3333333333333333,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.16666666666666666,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      0
+    ],
+    "elapsed_time": 10.268598794937134,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 108064
+  },
+  {
+    "model": "tft_simple",
+    "labeler": "multi_res_ema",
+    "success": true,
+    "collapsed": false,
+    "learned_something": false,
+    "accuracy": 0.3229166666666667,
+    "balanced_accuracy": 0.31493260639103443,
+    "f1_macro": 0.2535351219139341,
+    "unique_predictions": 2,
+    "prediction_classes": [
+      1,
+      2
+    ],
+    "elapsed_time": 6.5561089515686035,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 108064
+  },
+  {
+    "model": "tft_simple",
+    "labeler": "kalman_trend",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.3489583333333333,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.17245817245817244,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      0
+    ],
+    "elapsed_time": 6.64706826210022,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 108064
+  },
+  {
+    "model": "tft_optimized",
+    "labeler": "weak_supervision",
+    "success": false,
+    "error": "one of the variables needed for gradient computation has been modified by an inplace operation: [torch.FloatTensor [16, 45, 45]], which is output 0 of AsStridedBackward0, is at version 4; expected version 3 instead. Hint: enable anomaly detection to find the operation that failed to compute its gradient, with torch.autograd.set_detect_anomaly(True).",
+    "elapsed_time": 0.35007596015930176
+  },
+  {
+    "model": "tft_optimized",
+    "labeler": "multi_res_ema",
+    "success": false,
+    "error": "one of the variables needed for gradient computation has been modified by an inplace operation: [torch.FloatTensor [16, 45, 45]], which is output 0 of AsStridedBackward0, is at version 4; expected version 3 instead. Hint: enable anomaly detection to find the operation that failed to compute its gradient, with torch.autograd.set_detect_anomaly(True).",
+    "elapsed_time": 0.17250299453735352
+  },
+  {
+    "model": "tft_optimized",
+    "labeler": "kalman_trend",
+    "success": false,
+    "error": "one of the variables needed for gradient computation has been modified by an inplace operation: [torch.FloatTensor [16, 45, 45]], which is output 0 of AsStridedBackward0, is at version 4; expected version 3 instead. Hint: enable anomaly detection to find the operation that failed to compute its gradient, with torch.autograd.set_detect_anomaly(True).",
+    "elapsed_time": 0.20756840705871582
+  },
+  {
+    "model": "tft_optimized_v2",
+    "labeler": "weak_supervision",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.3333333333333333,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.16666666666666666,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      0
+    ],
+    "elapsed_time": 6.47525954246521,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 91424
+  },
+  {
+    "model": "tft_optimized_v2",
+    "labeler": "multi_res_ema",
+    "success": true,
+    "collapsed": false,
+    "learned_something": false,
+    "accuracy": 0.3177083333333333,
+    "balanced_accuracy": 0.3427230046948357,
+    "f1_macro": 0.17702204228520016,
+    "unique_predictions": 2,
+    "prediction_classes": [
+      0,
+      1
+    ],
+    "elapsed_time": 5.914672613143921,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 91424
+  },
+  {
+    "model": "tft_optimized_v2",
+    "labeler": "kalman_trend",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.34375,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.17054263565891473,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      2
+    ],
+    "elapsed_time": 5.95292592048645,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 91424
+  },
+  {
+    "model": "tft_optimized_v3",
+    "labeler": "weak_supervision",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.3333333333333333,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.16666666666666666,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      0
+    ],
+    "elapsed_time": 7.155211925506592,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 122527
+  },
+  {
+    "model": "tft_optimized_v3",
+    "labeler": "multi_res_ema",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.3697916666666667,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.17997465145754118,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      1
+    ],
+    "elapsed_time": 7.081145286560059,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 122527
+  },
+  {
+    "model": "tft_optimized_v3",
+    "labeler": "kalman_trend",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.34375,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.17054263565891473,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      2
+    ],
+    "elapsed_time": 7.192827224731445,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 122527
+  },
+  {
+    "model": "tft_optimized_v4",
+    "labeler": "weak_supervision",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.3333333333333333,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.16666666666666666,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      0
+    ],
+    "elapsed_time": 7.07439661026001,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 100830
+  },
+  {
+    "model": "tft_optimized_v4",
+    "labeler": "multi_res_ema",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.3229166666666667,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.16272965879265092,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      2
+    ],
+    "elapsed_time": 6.468244552612305,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 100830
+  },
+  {
+    "model": "tft_optimized_v4",
+    "labeler": "kalman_trend",
+    "success": true,
+    "collapsed": false,
+    "learned_something": false,
+    "accuracy": 0.2864583333333333,
+    "balanced_accuracy": 0.30294470124978595,
+    "f1_macro": 0.2139663182346109,
+    "unique_predictions": 2,
+    "prediction_classes": [
+      1,
+      2
+    ],
+    "elapsed_time": 8.38723635673523,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 100830
+  },
+  {
+    "model": "tft_optimized_v5",
+    "labeler": "weak_supervision",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.3333333333333333,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.16666666666666666,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      0
+    ],
+    "elapsed_time": 19.990352392196655,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 1030782
+  },
+  {
+    "model": "tft_optimized_v5",
+    "labeler": "multi_res_ema",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.3697916666666667,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.17997465145754118,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      1
+    ],
+    "elapsed_time": 17.441625833511353,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 1030782
+  },
+  {
+    "model": "tft_optimized_v5",
+    "labeler": "kalman_trend",
+    "success": true,
+    "collapsed": true,
+    "learned_something": false,
+    "accuracy": 0.34375,
+    "balanced_accuracy": 0.3333333333333333,
+    "f1_macro": 0.17054263565891473,
+    "unique_predictions": 1,
+    "prediction_classes": [
+      2
+    ],
+    "elapsed_time": 20.829291582107544,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 1030782
+  },
+  {
+    "model": "tft_enhanced",
+    "labeler": "weak_supervision",
+    "success": true,
+    "collapsed": false,
+    "learned_something": false,
+    "accuracy": 0.328125,
+    "balanced_accuracy": 0.328125,
+    "f1_macro": 0.2343907682857268,
+    "unique_predictions": 2,
+    "prediction_classes": [
+      0,
+      2
+    ],
+    "elapsed_time": 28.266104221343994,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 412707
+  }
+]

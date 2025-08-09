@@ -1,0 +1,21 @@
+[
+  {
+    "model": "msht_ultra_simple",
+    "labeler": "weak_supervision",
+    "success": true,
+    "collapsed": false,
+    "learned_something": false,
+    "accuracy": 0.3072916666666667,
+    "balanced_accuracy": 0.3072916666666667,
+    "f1_macro": 0.24090902971310094,
+    "unique_predictions": 2,
+    "prediction_classes": [
+      0,
+      2
+    ],
+    "elapsed_time": 21.98246169090271,
+    "train_samples": 764,
+    "test_samples": 192,
+    "total_parameters": 136071
+  }
+]

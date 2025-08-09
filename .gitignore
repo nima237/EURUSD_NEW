@@ -1,0 +1,38 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+ENV/
+.env
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Editors/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data & model artifacts
+Dataset_Cleaned.csv
+dataset_with_all_labels.csv
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Outputs
+outputs/
+label_compare/outputs/
+
+# Logs
+*.log
